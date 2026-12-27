@@ -77,12 +77,9 @@ I didn’t start as a coding expert. Strong fundamentals and consistency over sh
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=abhishek-s-gupta&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-s-gupta&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=abhishek-s-gupta&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-s-gupta&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution graph" />
 
 <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
 
