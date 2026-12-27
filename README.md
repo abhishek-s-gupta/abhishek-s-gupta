@@ -54,11 +54,7 @@ I didn’t start as a coding expert. Strong fundamentals and consistency over sh
 
 ## 🏆 Hackathons
 
-- 🥇 Winner, SparkCodes 2026 (1st Place | FinTech Doamain)
-- 🏅 Finalist, Hack2Ignite (national level): top 30 of 1200+ teams
-- 🏅 Finalist, MUSA CodeX 2026
-- 🏅 Finalist, Hackverse 19 (top 30)
-- 🐞 18th rank, Blackbox Debuggathon (NEXUS’26)
+<img src="hackathons.svg" width="100%" alt="SparkCodes 2026 winner; finalist at Hack2Ignite, MUSA CodeX 2026 and Hackverse 19; 18th rank at Blackbox Debuggathon">
 
 ## 💼 Experience
 
