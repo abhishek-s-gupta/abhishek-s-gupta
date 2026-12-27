@@ -91,6 +91,7 @@ I didn’t start as a coding expert. Strong fundamentals and consistency over sh
 
 [![Resume](https://img.shields.io/badge/Resume-PDF-111827?style=for-the-badge)](Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-sgupta)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/abhixbuilds)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhisheksandeepgupta@gmail.com)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/abhisheksan4hkq)
 [![Unstop](https://img.shields.io/badge/Unstop-1C4980?style=for-the-badge)](https://unstop.com/u/abhisgup84480)
