@@ -1,152 +1,98 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=38bdf8&height=220&section=header&text=Abhishek%20S%20Gupta&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Electronics%20%26%20Computer%20Science%20Engineering%20Student&descAlignY=55&descSize=18" width="100%"/>
+<img src="hero.svg" width="100%" alt="Abhishek Gupta: Full-Stack and AI developer, open to SDE internships" />
 
-<a href="https://github.com/abhishek-s-gupta">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Learning+DSA+%2B+Python+one+day+at+a+time;2nd+Year+ECSE+Student;Building+AI-powered+mini+projects;Open+to+Internship+Opportunities" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Open%20to%20Work-38BDF8?style=for-the-badge&logo=handshake&logoColor=white" />
-
-<img src="https://komarev.com/ghpvc/?username=abhishek-s-gupta&color=38bdf8&style=flat-square&label=Profile+Views" />
-<img src="https://img.shields.io/github/followers/abhishek-s-gupta?label=Followers&style=flat-square&color=38bdf8" />
+<img src="https://komarev.com/ghpvc/?username=abhishek-s-gupta&label=Profile+views&color=blue" alt="Profile views" />
 
 </div>
 
-<br/>
+<img src="ticker.svg" width="100%" alt="React, FastAPI, Python, Java, C++, JavaScript, SQLite, Git" />
 
-## 🧠 Who I Am
+## 👋 About Me
 
-```ts
-const abhishek = {
-  title: "Electronics & Computer Science Engineering Student (2nd Year)",
-  currentlyLearning: ["DSA", "Python"],
-  stack: {
-    languages: ["C", "C++", "Python", "Java"],
-    frontend: ["HTML", "CSS"],
-    tools: ["Git", "GitHub"],
-  },
-  launchedProjects: [
-    "The-Guardian-Ai",
-    "Desert-ai-pro",
-    "smart-expense-tracker",
-  ],
-  certifications: [],
-  status: "Vibe coder 🎧 building things that solve real problems",
-  openTo: "Internship opportunities",
-};
-```
+I didn’t start as a coding expert. Strong fundamentals and consistency over shortcuts got me moving.
 
-<br/>
-
-## 🚀 Featured Projects
-
-### 🛡️ The Guardian AI
-
-Scans Terms & Conditions documents and tells you how safe (or risky) they actually are.
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-s-gupta&repo=The-Guardian-Ai&theme=nord&border_color=38bdf8&title_color=38bdf8" />
-</div>
-
-| Layer     | Technology |
-|-----------|------------|
-| Core      | Python     |
-| Version Control | Git / GitHub |
-
-🔗 [Code](https://github.com/abhishek-s-gupta/The-Guardian-Ai)
-
-<br/>
-
-### 🏜️ Desert AI Pro
-
-Scans low-light / unclear desert images and identifies what's in them — trees, stones, and other terrain features that are hard to make out with the naked eye.
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-s-gupta&repo=Desert-ai-pro&theme=nord&border_color=38bdf8&title_color=38bdf8" />
-</div>
-
-| Layer     | Technology |
-|-----------|------------|
-| Core      | Python     |
-| Domain    | Image Recognition |
-
-🔗 [Code](https://github.com/abhishek-s-gupta/Desert-ai-pro)
-
-<br/>
-
-### 💰 Smart Expense Tracker
-
-A basic expense tracker built with Python to log and manage day-to-day spending.
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=abhishek-s-gupta&repo=smart-expense-tracker&theme=nord&border_color=38bdf8&title_color=38bdf8" />
-</div>
-
-| Layer     | Technology |
-|-----------|------------|
-| Core      | Python     |
-
-🔗 [Code](https://github.com/abhishek-s-gupta/smart-expense-tracker)
-
-<br/>
+- 🎓 Second-year B.Tech, Electronics & Computer Science, Shree L. R. Tiwari College of Engineering (University of Mumbai), 2025–2029
+- 🔨 I build full-stack and AI products with React, FastAPI, Python and Java
+- 🌱 Sharpening Data Structures & Algorithms
+- 💼 Looking for SDE, full-stack and AI internships
+- 🤝 Up for hackathon teams and startup ideas
 
 ## 🛠️ Tech Stack
 
-**Languages**
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,react,fastapi,sqlite,html,css,git,github" alt="C, C++, Java, Python, JavaScript, React, FastAPI, SQLite, HTML, CSS, Git, GitHub" />
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java" />
+## 🔥 Featured Projects
 
-**Frontend**
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css" />
+<a href="https://github.com/abhishek-s-gupta/Kisan-Bazaar"><img src="card1.svg" width="49%" alt="Kisan-Bazaar: AI agri marketplace" /></a>
+<a href="https://github.com/abhishek-s-gupta/LoanLens-app"><img src="card2.svg" width="49%" alt="LoanLens-app: AI contract analyzer" /></a>
+<a href="https://github.com/abhishek-s-gupta/ResQroute"><img src="card3.svg" width="49%" alt="ResQroute: Golden-hour ambulance routing" /></a>
+<a href="https://github.com/abhishek-s-gupta/ResearchGraph"><img src="card4.svg" width="49%" alt="ResearchGraph: Research graph with AI agents" /></a>
+<a href="https://github.com/abhishek-s-gupta/ReUseHub-next"><img src="card5.svg" width="49%" alt="ReUseHub-next: Campus material reuse" /></a>
+<a href="https://github.com/abhishek-s-gupta/SpaceHackathon-Antriksh-AI"><img src="card6.svg" width="49%" alt="Antriksh-AI: Mission operations copilot" /></a>
 
-**Dev Tools**
+</div>
 
-<img src="https://skillicons.dev/icons?i=git,github" />
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
-<br/>
+| Project | What it does |
+|---|---|
+| [void-store](https://github.com/abhishek-s-gupta/void-store) | E-commerce store with cart, orders and authentication |
+| [Circle](https://github.com/abhishek-s-gupta/Circle) | Social app with profiles, posts, comments and follows |
+| [flowboard](https://github.com/abhishek-s-gupta/flowboard) | Collaborative project management tool |
+| [huddle](https://github.com/abhishek-s-gupta/huddle) | Real-time video conferencing and collaboration |
+| [TradeGuard-AI](https://github.com/abhishek-s-gupta/TradeGuard-AI) | AI project |
+| [Smart-RFID-Power-Saver](https://github.com/abhishek-s-gupta/Smart-RFID-Power-Saver) | RFID-based power saving project in C++ |
+| [Smart-Expense-Tracker](https://github.com/abhishek-s-gupta/Smart-Expense-Tracker) | Python expense tracker with OOP, file handling and a GUI |
+| [QR-Code-Generator](https://github.com/abhishek-s-gupta/QR-Code-Generator) | Python tool that creates QR codes from text and URLs |
+
+</details>
+
+## 🏆 Hackathons
+
+- 🥇 Winner, SparkCodes 2026
+- 🏅 Finalist, Hack2Ignite (national level): top 30 of 1200+ teams
+- 🏅 Finalist, MUSA CodeX 2026
+- 🏅 Finalist, Hackverse 19
+- 🐞 18th rank, Blackbox Debuggathon (NEXUS’26)
+
+## 💼 Experience
+
+- Software Development Intern, Prodigy InfoTech (Nov–Dec 2026)
+- Full Stack Development Intern, CodeAlpha (Oct–Nov 2026)
+- AI Prompt Engineering Intern, InAmigos Foundation (Sep–Oct 2026)
+
+## 🌟 Leadership
+
+- Google Student Ambassador (May–Nov 2026)
+- Internshala Student Partner (Jun–Sep 2026)
+- Campus Mantri, GeeksforGeeks (Jan–Jun 2026)
+- Student Marketing & Engagement Partner, COMET’26, IIT Roorkee (Feb–Apr 2026)
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=abhishek-s-gupta&show_icons=true&theme=nord&border_color=38bdf8&title_color=38bdf8&icon_color=38bdf8&text_color=c0caf5" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-s-gupta&layout=compact&theme=nord&border_color=38bdf8&title_color=38bdf8&text_color=c0caf5" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=abhishek-s-gupta&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-s-gupta&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=abhishek-s-gupta&theme=nord&border=38bdf8&background=1a1b27&ring=38bdf8&fire=38bdf8" width="60%" />
+<img src="https://streak-stats.demolab.com?user=abhishek-s-gupta&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-</div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-s-gupta&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution graph" />
 
-## 🏆 Trophies
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=abhishek-s-gupta&theme=nord&no-frame=true&no-bg=true&row=1&column=6" />
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-s-gupta&theme=nord&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" width="90%" />
-</div>
-
-<br/>
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/abhishek-s-gupta">
-  <img src="https://img.shields.io/badge/LinkedIn-38bdf8?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:abhisheksandeepgupta@gmail.com">
-  <img src="https://img.shields.io/badge/Email-38bdf8?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<img src="https://raw.githubusercontent.com/abhishek-s-gupta/abhishek-s-gupta/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 
 </div>
 
-<br/>
+## 🤝 Connect
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=38bdf8&height=120&section=footer&animation=twinkling" width="100%"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-sgupta)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhisheksandeepgupta@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer&animation=twinkling" width="100%" alt="" />
