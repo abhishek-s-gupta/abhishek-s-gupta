@@ -92,5 +92,8 @@ I didn’t start as a coding expert. Strong fundamentals and consistency over sh
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/abhisheksan4hkq)
 [![Unstop](https://img.shields.io/badge/Unstop-1C4980?style=for-the-badge)](https://unstop.com/u/abhisgup84480)
 
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer&animation=twinkling" width="100%" alt="" />
