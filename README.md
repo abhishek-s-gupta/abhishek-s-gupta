@@ -69,19 +69,30 @@ I didn’t start as a coding expert. Strong fundamentals and consistency over sh
 - Campus Mantri, GeeksforGeeks (Jan–Jun 2026)
 - Student Marketing & Engagement Partner, COMET’26, IIT Roorkee (Feb–Apr 2026)
 
-## 📊 GitHub Stats
+# 📊 GitHub Stats:
+<table>
+  <tr>
+    <td>
+      <img src="https://nirzak-streak-stats.vercel.app/?user=abhishek-s-gupta&theme=neon-palenight&hide_border=true&card_width=705" alt="" />
+    </td>
+   </tr>
+  <tr>
+    <td>
+      <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhishek-s-gupta&theme=2077">
+     </td>
+   </tr>
+</table><table>
+  <tr>
+    <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=abhishek-s-gupta&theme=aura_dark"></td>
+    <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhishek-s-gupta&theme=aura_dark"></td>
+  </tr>
+</table>
 
-<div align="center">
+### 🏆 GitHub Trophies
+![](https://github-profile-repo.vercel.app/?username=abhishek-s-gupta&theme=darkhub&no-frame=false&no-bg=false&margin-w=4)
 
+![115834477-dbab4500-a447-11eb-908a-139a6edaec5c](https://user-images.githubusercontent.com/105775899/235299569-e15e9b1c-09cc-492a-ad8e-cef25979d4d1.gif)
 
-<img src="https://streak-stats.demolab.com?user=abhishek-s-gupta&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-
-<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
-
-<img src="https://raw.githubusercontent.com/abhishek-s-gupta/abhishek-s-gupta/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
-
-</div>
 
 ## 🤝 Connect
 
