@@ -93,6 +93,12 @@ I didn’t start as a coding expert. Strong fundamentals and consistency over sh
 
 ![115834477-dbab4500-a447-11eb-908a-139a6edaec5c](https://user-images.githubusercontent.com/105775899/235299569-e15e9b1c-09cc-492a-ad8e-cef25979d4d1.gif)
 
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/abhishek-s-gupta/abhishek-s-gupta/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
+</div>
+
 
 ## 🤝 Connect
 
